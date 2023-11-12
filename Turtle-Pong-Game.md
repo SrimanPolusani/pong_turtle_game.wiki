@@ -8,7 +8,7 @@ It is a ping-pong game built with Turtle module. It had three objects which inhe
 * Backend: Python 3
 
 # Code
-1.main.py
+1. main.py
 ```Python
 import random
 import time
@@ -70,7 +70,7 @@ while r_score_turtle.repeat and l_score_turtle.repeat:
 
 screen.exitonclick()
 ```
-2.paddle.py
+2. paddle.py
 ```Python
 from turtle import Turtle
 
@@ -114,7 +114,7 @@ class Paddle(Turtle):  # Inheriting the turtle object
             self.paddle_down_increment = 40
             new_relocation = False  # breaks the loop
 ```
-3.ball.py
+3. ball.py
 ```Python
 import random
 from turtle import Turtle
@@ -174,7 +174,7 @@ class Ball(Turtle):  # Inheriting the turtle object
             self.incremental_y *= 1.020
             self.disco_colors()
 ```
-4.scorecard.py
+4. scorecard.py
 ```Python
 from turtle import Turtle
 
